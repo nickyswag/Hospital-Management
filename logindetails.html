@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <style>
+        body {
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+        }
+        .login-container {
+            background: rgba(255, 255, 255, 0.95);
+            width: 400px;
+            margin: 100px auto;
+            padding: 30px 40px 25px 40px;
+            border-radius: 15px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+        }
+        .login-container h1 {
+            font-size: 1.7em;
+            margin-bottom: 15px;
+            color: #444;
+        }
+        .login-img {
+            display: block;
+            margin: 0 auto 12px auto;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+        }
+        table { margin: 0 auto; }
+        td { padding: 8px; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <img class="login-img" src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="User Icon">
+        <div align="center">
+            <h1>User Login</h1>
+        </div>
+        <form action="TechinSevlet" method="post">
+            <table>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" name="txtName" required></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" name="txtPwd" required></td>
+                </tr>
+                <tr>
+                    <td>Education:</td>
+                    <td>
+                        <select name="txtEducation" required>
+                            <option value="">Select</option>
+                            <option value="High School">High School</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Graduation">Graduation</option>
+                            <option value="Post Graduation">Post Graduation</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="submit" value="Login"></td>
+                    <td><input type="reset"></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
